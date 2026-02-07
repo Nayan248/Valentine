@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine</title>
+<style>
+body{
+height:100vh;
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#f7a1c4,#9b5fa3);
+font-family:Arial;
+}
+.card{
+background:rgba(255,255,255,0.18);
+padding:28px;
+border-radius:22px;
+text-align:center;
+backdrop-filter:blur(12px);
+color:white;
+width:260px;
+}
+button{
+margin:10px;
+padding:10px 22px;
+border:none;
+border-radius:25px;
+font-size:16px;
+cursor:pointer;
+}
+.yes{
+background:#ff5fa2;
+color:white;
+}
+.no{
+background:transparent;
+border:1px solid white;
+color:white;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+<p>Just one question for you</p>
+<h2>Aishwarya,<br>will you be my Valentine? 💖</h2>
+<button class="yes" onclick="yes()">Yes 💕</button>
+<button class="no">No</button>
+</div>
+
+<script>
+function yes(){
+alert("Yay! 💖 You made my day!");
+}
+</script>
+
+</body>
+</html>
